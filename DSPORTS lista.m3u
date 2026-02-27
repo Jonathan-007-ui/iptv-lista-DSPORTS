@@ -1,0 +1,10 @@
+#EXTM3U
+
+#EXTINF:-1 tvg-name="DSPORTS" tvg-logo="https://ibb.co/fG0VCLJf" group-title="DSPORTS",DSPORTS
+https://kh5vy.envivoslatam.org/dsports/tracks-v1a1/mono.m3u8?ip=200.24.149.57&token=00a54b59d515f7a18ec40d11b28b566b0e7d46f2-6e-1772212842-1772158842
+
+#EXTINF:-1 tvg-name="DSPORTS" tvg-logo="https://ibb.co/fG0VCLJf" group-title="DSPORTS",DSPORTS
+https://vg7ie.envivoslatam.org/hotflix/dsports/index.m3u8?token=00a54b59d515f7a18ec40d11b28b566b0e7d46f2-6e-1772212842-1772158842&ip=200.24.149.57
+
+#EXTINF:-1 tvg-name="DSPORTS" tvg-logo="https://ibb.co/fG0VCLJf" group-title="DSPORTS",DSPORTS
+https://aw1wcm92zq.fubohd.com/dsports/mono.m3u8?token=03a5008c2d2d0433adc9f8e6ceb07ea0f9e80f8a-9-1772185101-1772167101
